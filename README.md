@@ -32,7 +32,7 @@ Most of my professional work lives in private, company-managed repositories. The
 
 <p>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nodejs,graphql,tailwind,postgres,redis,prisma,docker,githubactions,vitest&theme=dark&perline=14">
+    <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cjs%2Creact%2Cnextjs%2Cvue%2Cnodejs%2Cgraphql%2Ctailwind%2Cpostgres%2Credis%2Cprisma%2Cdocker%2Cgithubactions%2Cvitest&theme=dark&perline=14">
     <img alt="TypeScript, JavaScript, React, Next.js, Vue, Node.js, GraphQL, Tailwind CSS, PostgreSQL, Redis, Prisma, Docker, GitHub Actions, Vitest" src="https://skillicons.dev/icons?i=ts,js,react,nextjs,vue,nodejs,graphql,tailwind,postgres,redis,prisma,docker,githubactions,vitest&theme=light&perline=14">
   </picture>
 </p>
