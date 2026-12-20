@@ -43,12 +43,12 @@ TypeScript · JavaScript · React · Next.js · Vue · Node.js · GraphQL · RES
 
 | Project | What it shows |
 | --- | --- |
-| **webhook-engine** | Webhook ingestion and delivery with signature verification, idempotency, exponential backoff, dead-lettering, replay and SSRF-safe outbound calls. Fastify, PostgreSQL, Redis, BullMQ. |
-| **ai-code-reviewer** | Pull request review assistant with configurable rules, provider abstraction, prompt-injection safeguards, cost limits and a deterministic offline mode. Runs as a GitHub Action. |
-| **Velorn** (headless-commerce) | Next.js storefront on the Shopify Storefront API with i18n, multi-currency, caching strategy, structured data and a full local demo mode. |
-| **Switchyard** (feature-flags) | Feature flag service with deterministic percentage rollouts, segments, RBAC, audit logs and a TypeScript SDK with local caching and fallbacks. |
-| **wfguard** (github-actions-toolkit) | Security linter for GitHub Actions workflows (injection, privileged triggers, unpinned actions, token permissions) with SARIF output and SHA pinning, plus hardened reusable workflows that pass it. |
-| **shopperf** (shopify-performance-cli) | CLI for Shopify storefront Core Web Vitals: Lighthouse lab runs, Chrome UX Report field data kept strictly separate, budgets that fail CI, and before/after comparisons that separate real changes from noise. |
+| [**webhook-engine**](https://github.com/fahmialdalou/webhook-engine) | Webhook ingestion and delivery with signature verification, idempotency, exponential backoff, dead-lettering, replay and SSRF-safe outbound calls. Fastify, PostgreSQL, Redis, BullMQ. |
+| [**ai-code-reviewer**](https://github.com/fahmialdalou/ai-code-reviewer) | Pull request review assistant with configurable rules, provider abstraction, prompt-injection safeguards, cost limits and a deterministic offline mode. Runs as a GitHub Action. |
+| [**Velorn**](https://github.com/fahmialdalou/headless-commerce) (headless-commerce) | Next.js storefront on the Shopify Storefront API with i18n, multi-currency, caching strategy, structured data and a full local demo mode. |
+| [**Switchyard**](https://github.com/fahmialdalou/feature-flags) (feature-flags) | Feature flag service with deterministic percentage rollouts, segments, RBAC, audit logs and a TypeScript SDK with local caching and fallbacks. |
+| [**wfguard**](https://github.com/fahmialdalou/github-actions-toolkit) (github-actions-toolkit) | Security linter for GitHub Actions workflows (injection, privileged triggers, unpinned actions, token permissions) with SARIF output and SHA pinning, plus hardened reusable workflows that pass it. |
+| [**shopperf**](https://github.com/fahmialdalou/shopify-performance-cli) (shopify-performance-cli) | CLI for Shopify storefront Core Web Vitals: Lighthouse lab runs, Chrome UX Report field data kept strictly separate, budgets that fail CI, and before/after comparisons that separate real changes from noise. |
 
 ## How I work
 
