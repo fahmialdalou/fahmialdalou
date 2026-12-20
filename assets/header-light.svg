@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-labelledby="title desc">
+  <title id="title">Fahmi Aldalou</title>
+  <desc id="desc">Senior Software Engineer and Tech Lead, Berlin</desc>
+  <rect width="1200" height="260" rx="16" fill="#f6f8fa"/>
+  <g fill="none" stroke="#d0d7de" stroke-width="1">
+    <path d="M820 0v260M880 0v260M940 0v260M1000 0v260M1060 0v260M1120 0v260"/>
+    <path d="M760 60h440M760 120h440M760 180h440"/>
+  </g>
+  <g fill="#0969da">
+    <circle cx="880" cy="120" r="5"/>
+    <circle cx="1000" cy="60" r="5"/>
+    <circle cx="1060" cy="180" r="5"/>
+  </g>
+  <path d="M880 120H940V60H1000M1000 60V180H1060" fill="none" stroke="#0969da" stroke-width="2"/>
+  <text x="64" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="52" font-weight="600" fill="#1f2328">Fahmi Aldalou</text>
+  <text x="64" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#59636e">Senior Software Engineer · Tech Lead · Berlin</text>
+  <rect x="64" y="190" width="48" height="3" rx="1.5" fill="#0969da"/>
+</svg>
